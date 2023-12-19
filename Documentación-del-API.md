@@ -1,1 +1,1 @@
-Welcome to the pokedex wiki!
+# EndPoint General
