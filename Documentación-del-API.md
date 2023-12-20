@@ -4,7 +4,7 @@
 | Body    | {<br>    "id_nombre_pokemon":"1"<br>} |
 | Método  | GET                                   |
 
-## Respuestas del servicio:
+### Respuestas del servicio:
 | Codigo | Cuerpo                                                                                       | Descripcion                         |
 | ------ | -------------------------------------------------------------------------------------------- | ----------------------------------- |
 | 500    | "mensaje": "Servicio no disponible"                                                          | El WS no se encuentra disponible    |
