@@ -1,9 +1,5 @@
 ## EndPoint General
-| Recurso | /pokedex |
-| ------- | -------- |
-| Body    | ```json
-              {
-                  "id_nombre_pokemon": "1"
-              }
-           ```   |
-| Método  | GET      |
+| Recurso | /pokedex                              |
+| ------- | ------------------------------------- |
+| Body    | {<br>    "id_nombre_pokemon":"1"<br>} |
+| Método  | GET                                   |
